@@ -69,8 +69,8 @@ android {
         applicationId = "com.mushaf.reader"
         minSdk = 24
         targetSdk = 36
-        versionCode = 67
-        versionName = "0.22.0"
+        versionCode = 68
+        versionName = "0.23.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         firebaseResources.forEach { (name, value) -> resValue("string", name, value) }

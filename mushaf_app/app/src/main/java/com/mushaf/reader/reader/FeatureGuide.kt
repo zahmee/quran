@@ -63,20 +63,18 @@ internal data class WhatsNewItem(
  * brings something worth showing; a release that does not touch it shows nothing.
  */
 internal object WhatsNew {
-    const val RELEASE = 67
+    const val RELEASE = 68
 
     val items = listOf(
         WhatsNewItem(
-            "بحثك لا يضيع",
-            "افتح نتيجة ثم ارجع إلى البحث، تجد الكلمة والنتائج وموضعك كما تركتها، والنتيجة التي فتحتها مميّزة.",
-            "search",
-            "return",
+            "آناء من قائمة نتلو",
+            "إن كان تطبيق آناء على جهازك فافتحه من قائمة «المزيد» مباشرة على المسبحة أو مواقيت الصلاة.",
+            "anaa",
         ),
         WhatsNewItem(
-            "زر «نتائج البحث»",
-            "بعد فتح نتيجة يظهر أسفل الصفحة زر يعيدك إلى نتائجك بلمسة.",
-            "search",
-            "return",
+            "اختر اختصاراتك",
+            "من الإعدادات ← القائمة ← آناء: المسبحة والصلاة والأذكار والتقويم والقبلة واليوم.",
+            "anaa",
         ),
     )
 }
